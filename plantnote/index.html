@@ -4034,8 +4034,8 @@ function fillAuto(root) {
 }
 const autoImg = (id, kind = "whole", idx = 0, cls = "") => `<img ${cls ? `class="${cls}"` : ""} data-auto="${id}" data-kind="${kind}" data-idx="${idx}" hidden alt="" loading="lazy" referrerpolicy="no-referrer">`;
 // 목록 대표 사진: 내가 올린 사진이 먼저, 없으면 기본 사진
-// 관엽식물은 목록 대표 사진으로 잎 사진을 써요
-const thumbFor = (p, own) => own ? `<img class="thumb" data-photo="${own}" hidden alt="">` : autoImg(p.id, p.cat === "foliage" ? "leaf" : "whole", 0, "thumb");
+// 관엽식물은 목록 대표 사진으로 잎 사진을, 꽃 식물은 꽃 사진을 써요 (꽃 사진이 없으면 전체 사진)
+const thumbFor = (p, own) => own ? `<img class="thumb" data-photo="${own}" hidden alt="">` : autoImg(p.id, p.cat === "foliage" ? "leaf" : p.cat === "flower" && hasFlower(p) ? "flower" : "whole", 0, "thumb");
 // 상세 화면의 기본 사진 6장 (꽃이 없는 식물은 4장)
 function autoGallery(p) {
   const kinds = PHOTO_SLOTS.filter(([k]) => k !== "flower" || hasFlower(p));
