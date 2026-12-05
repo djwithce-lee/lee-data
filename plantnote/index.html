@@ -134,6 +134,8 @@ nav.tabs svg { width: 22px; height: 22px; }
 .mover button { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); font-size: .8rem; }
 .mover button[disabled] { opacity: .3; cursor: default; }
 img.thumb { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; vertical-align: middle; margin-right: 10px; }
+/* 사진이 없는 식물도 목록 줄이 맞도록 잎 모양 자리 표시 */
+img.thumb[hidden] { display: inline-block !important; background: var(--leaf-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237cc39c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19c0-8 5-14 14-14 0 9-6 14-14 14z'/%3E%3Cpath d='M5 19l8-8'/%3E%3C/svg%3E") center / 24px no-repeat; }
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 4px; }
 .auto-gallery { display: grid; gap: 6px; margin: 14px 0 2px; }
 .auto-gallery .k { font-size: .8rem; color: var(--muted); text-align: center; }

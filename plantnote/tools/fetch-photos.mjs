@@ -20,6 +20,8 @@ const html = (await fs.readFile(path.join(ROOT, "index.html"), "utf8")).replace(
 const start = html.indexOf("const PLANTS = [");
 const end = html.indexOf("];\nconst CAT_OF");
 const PLANTS = Function(`return ${html.slice(start + "const PLANTS = ".length, end)}]`)();
+// 새로 넣을 후보 식물(tools/candidates.json)도 사진을 받아 둬요. 사진이 확실한 식물만 나중에 앱 목록으로 옮겨요
+try { const ids = new Set(PLANTS.map(p => p.id)); for (const c of JSON.parse(await fs.readFile(path.join(ROOT, "tools", "candidates.json"), "utf8"))) if (!ids.has(c.id)) PLANTS.push(c); } catch {}
 const setFrom = name => new Set(JSON.parse(html.match(new RegExp(`const ${name} = new Set\\((\\[[^\\]]*\\])\\)`))[1]));
 const NO_FLOWER = setFrom("NO_FLOWER"), NO_FLOWER_GENUS = setFrom("NO_FLOWER_GENUS"), FRUIT_GENUS = setFrom("FRUIT_GENUS");
 // 앱의 hasFlower·hasFruit 와 같은 규칙
