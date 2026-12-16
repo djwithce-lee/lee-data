@@ -1,41 +1,14 @@
 [
 {
-"id": "t8_per_hybrida",
-"name": "시네라리아",
+"id": "t8_mon_didyma",
+"name": "모나르다",
 "alias": [
-"Cineraria",
-"Pericallis × hybrida",
-"Florist's Cineraria",
-"세네시오"
+"베르가못",
+"Monarda",
+"Monarda didyma",
+"Bee Balm"
 ],
-"sci": "Pericallis hybrida",
-"cat": "flower",
-"light": 2,
-"amount": 2,
-"days": 3,
-"winter": 7,
-"temp": "8~18℃",
-"min": 3,
-"pet": true,
-"care": "데이지 모양 꽃이 화분 가득 둥글게 피어요. 서늘하고 밝은 창가가 좋아요. 물이 마르면 금방 시드니 겉흙이 마르면 바로 주되 잎에는 닿지 않게 주세요.",
-"habitat": "카나리아 제도",
-"family": "Asteraceae",
-"familyKo": "국화과",
-"size": "s",
-"propagation": [
-"seed"
-]
-},
-{
-"id": "t8_hel_autumnale",
-"name": "헬레니움",
-"alias": [
-"Helenium",
-"Helenium autumnale",
-"Sneezeweed",
-"재채기풀"
-],
-"sci": "Helenium autumnale",
+"sci": "Monarda didyma",
 "cat": "flower",
 "light": 3,
 "amount": 2,
@@ -43,125 +16,125 @@
 "winter": 14,
 "temp": "15~28℃",
 "min": -25,
-"pet": false,
-"care": "가운데가 둥글게 솟은 노랑·주황 꽃이 늦여름부터 가을까지 피어요. 물을 좋아해 흙이 마르지 않게 주세요. 초여름에 한 번 순을 잘라주면 덜 쓰러져요.",
-"habitat": "북아메리카",
-"family": "Asteraceae",
-"familyKo": "국화과",
-"size": "m",
-"propagation": [
-"division",
-"seed"
-]
-},
-{
-"id": "t8_lia_spicata",
-"name": "리아트리스",
-"alias": [
-"Liatris",
-"Liatris spicata",
-"Blazing Star",
-"꽃방망이"
-],
-"sci": "Liatris spicata",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 4,
-"winter": 14,
-"temp": "15~28℃",
-"min": -25,
 "pet": true,
-"care": "보라색 꽃이 꽃대 위에서부터 아래로 피어 내려와요. 구근처럼 생긴 뿌리라 과습하면 썩으니 겉흙이 마르면 주세요. 겨울엔 땅 위가 시들고 봄에 다시 나와요.",
+"care": "왕관 모양의 붉은 꽃이 피고 잎에서 상큼한 향이 나요. 물을 좋아해 흙이 마르지 않게 주세요. 바람이 잘 통해야 흰가루병이 덜 생겨요.",
 "habitat": "북아메리카 동부",
-"family": "Asteraceae",
-"familyKo": "국화과",
-"size": "m",
-"propagation": [
-"division",
-"seed"
-]
-},
-{
-"id": "t8_sca_columbaria",
-"name": "스카비오사",
-"alias": [
-"체꽃",
-"Scabiosa",
-"Scabiosa columbaria",
-"Pincushion Flower"
-],
-"sci": "Scabiosa columbaria",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 4,
-"winter": 10,
-"temp": "10~25℃",
-"min": -15,
-"pet": true,
-"care": "바늘꽂이 같은 둥근 꽃이 가는 꽃대 끝에 피어요. 배수가 좋은 흙에서 잘 자라고, 시든 꽃을 따주면 오래 피어요. 겉흙이 마르면 주세요.",
-"habitat": "유럽·북아프리카",
-"family": "Caprifoliaceae",
-"familyKo": "인동과",
-"size": "s",
-"propagation": [
-"seed",
-"division"
-]
-},
-{
-"id": "t8_phy_virginiana",
-"name": "피소스테기아",
-"alias": [
-"꽃범의꼬리",
-"Physostegia",
-"Physostegia virginiana",
-"Obedient Plant"
-],
-"sci": "Physostegia virginiana",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 3,
-"winter": 14,
-"temp": "15~28℃",
-"min": -25,
-"pet": true,
-"care": "분홍 꽃이 사각 꽃대에 층층이 피어요. 꽃을 옆으로 밀면 그 자리에 머물러요. 물을 좋아하니 흙이 마르지 않게 주세요. 잘 번지니 가끔 포기를 나눠 주세요.",
-"habitat": "북아메리카",
 "family": "Lamiaceae",
 "familyKo": "꿀풀과",
 "size": "m",
 "propagation": [
+"division",
+"cutting"
+]
+},
+{
+"id": "t8_ery_planum",
+"name": "에린지움",
+"alias": [
+"Eryngium",
+"Eryngium planum",
+"Sea Holly",
+"씨홀리"
+],
+"sci": "Eryngium planum",
+"cat": "flower",
+"light": 3,
+"amount": 1,
+"days": 6,
+"winter": 14,
+"temp": "12~28℃",
+"min": -25,
+"pet": true,
+"care": "가시 같은 포엽에 둘러싸인 푸른 공 모양 꽃이 피어요. 건조에 강하니 흙이 충분히 마른 뒤 주세요. 말려도 색이 오래가요.",
+"habitat": "중앙유럽·중앙아시아",
+"family": "Apiaceae",
+"familyKo": "산형과",
+"size": "m",
+"propagation": [
+"seed"
+]
+},
+{
+"id": "t8_pen_digitalis",
+"name": "펜스테몬",
+"alias": [
+"Penstemon",
+"Penstemon digitalis",
+"Beardtongue",
+"펜스티몬"
+],
+"sci": "Penstemon digitalis",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 4,
+"winter": 14,
+"temp": "12~28℃",
+"min": -25,
+"pet": true,
+"care": "종 모양 흰 꽃이 꽃대 가득 피어요. 배수가 좋은 흙에서 잘 자라고 겨울 과습을 싫어해요. 겉흙이 마르면 주세요.",
+"habitat": "북아메리카 동부",
+"family": "Plantaginaceae",
+"familyKo": "질경이과",
+"size": "m",
+"propagation": [
+"division",
+"seed"
+]
+},
+{
+"id": "t8_heu_sanguinea",
+"name": "휴케라",
+"alias": [
+"Heuchera",
+"Heuchera sanguinea",
+"Coral Bells",
+"산호종"
+],
+"sci": "Heuchera sanguinea",
+"cat": "flower",
+"light": 2,
+"amount": 2,
+"days": 4,
+"winter": 10,
+"temp": "10~25℃",
+"min": -20,
+"pet": true,
+"care": "둥근 잎 위로 가는 꽃대에 붉은 작은 종 꽃이 피어요. 반그늘이 좋고, 겉흙이 마르면 주세요. 포기가 위로 솟으면 흙을 더 덮어주세요.",
+"habitat": "미국 남서부·멕시코 북부",
+"family": "Saxifragaceae",
+"familyKo": "범의귀과",
+"size": "s",
+"propagation": [
 "division"
 ]
 },
 {
-"id": "t8_mal_sylvestris",
-"name": "당아욱",
+"id": "t8_del_elatum",
+"name": "델피니움",
 "alias": [
-"말로우",
-"Malva",
-"Malva sylvestris",
-"Common Mallow"
+"Delphinium",
+"Delphinium elatum",
+"Larkspur",
+"제비고깔"
 ],
-"sci": "Malva sylvestris",
+"sci": "Delphinium elatum",
 "cat": "flower",
 "light": 3,
 "amount": 2,
 "days": 3,
 "winter": 10,
-"temp": "12~28℃",
-"min": -15,
-"pet": true,
-"care": "보라색 줄무늬가 있는 분홍 꽃이 여름 내내 피어요. 키가 크게 자라니 받침대를 세워주세요. 겉흙이 마르면 흠뻑 주세요.",
-"habitat": "유럽·서아시아·북아프리카",
-"family": "Malvaceae",
-"familyKo": "아욱과",
+"temp": "10~22℃",
+"min": -25,
+"pet": false,
+"care": "키 큰 꽃대에 푸른 꽃이 빼곡히 피어요. 서늘한 곳을 좋아하고 더위에 약해요. 흙이 마르지 않게 주고, 꽃대가 쓰러지지 않게 받침대를 세워주세요. 독성이 있어요.",
+"habitat": "유럽·아시아 산지",
+"family": "Ranunculaceae",
+"familyKo": "미나리아재비과",
 "size": "m",
 "propagation": [
-"seed"
+"seed",
+"division"
 ]
 }
 ]
