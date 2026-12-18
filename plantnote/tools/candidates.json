@@ -1,138 +1,137 @@
 [
 {
-"id": "t8_hel_orientalis",
-"name": "헬레보루스",
+"id": "t8_sci_siberica",
+"name": "실라 시베리카",
 "alias": [
-"크리스마스로즈",
-"렌텐로즈",
-"Hellebore",
-"Helleborus orientalis"
+"Scilla",
+"Scilla siberica",
+"Siberian Squill",
+"시베리아무릇"
 ],
-"sci": "Helleborus orientalis",
+"sci": "Scilla siberica",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 5,
+"winter": 21,
+"temp": "5~20℃",
+"min": -30,
+"pet": false,
+"care": "이른 봄 진한 파란색 작은 종 꽃이 고개 숙여 피어요. 가을에 구근을 심고, 꽃이 지고 잎이 누래지면 물을 끊으세요. 추위에 아주 강해요.",
+"habitat": "러시아 남서부·코카서스",
+"family": "Asparagaceae",
+"familyKo": "비짜루과",
+"size": "s",
+"propagation": [
+"bulb"
+]
+},
+{
+"id": "t8_ink_uniflorum",
+"name": "이페이온",
+"alias": [
+"자화부추",
+"Ipheion",
+"Ipheion uniflorum",
+"Spring Starflower"
+],
+"sci": "Ipheion uniflorum",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 5,
+"winter": 21,
+"temp": "5~22℃",
+"min": -15,
+"pet": false,
+"care": "봄에 별 모양 연보라 꽃이 피고 잎에서 부추 향이 나요. 가을에 구근을 심고 꽃이 진 뒤 잎이 시들면 물을 줄이세요.",
+"habitat": "아르헨티나·우루과이",
+"family": "Amaryllidaceae",
+"familyKo": "수선화과",
+"size": "s",
+"propagation": [
+"bulb"
+]
+},
+{
+"id": "t8_leu_aestivum",
+"name": "레우코줌",
+"alias": [
+"스노플레이크",
+"Leucojum",
+"Leucojum aestivum",
+"Summer Snowflake"
+],
+"sci": "Leucojum aestivum",
 "cat": "flower",
 "light": 2,
 "amount": 2,
-"days": 5,
-"winter": 7,
-"temp": "5~20℃",
+"days": 4,
+"winter": 21,
+"temp": "5~22℃",
 "min": -20,
 "pet": false,
-"care": "한겨울부터 이른 봄까지 고개 숙인 꽃이 피어요. 반그늘에서 잘 자라고, 겉흙이 마르면 주세요. 오래된 잎은 꽃이 올라올 때 잘라주면 꽃이 잘 보여요. 독성이 있어요.",
-"habitat": "그리스·튀르키예·코카서스",
-"family": "Ranunculaceae",
-"familyKo": "미나리아재비과",
+"care": "꽃잎 끝에 초록 점이 있는 흰 종 꽃이 봄에 피어요. 습한 곳을 좋아하니 흙이 마르지 않게 주세요. 잎이 시들면 휴면해요.",
+"habitat": "유럽·서아시아",
+"family": "Amaryllidaceae",
+"familyKo": "수선화과",
 "size": "s",
 "propagation": [
-"division",
-"seed"
+"bulb"
 ]
 },
 {
-"id": "t8_ber_cordifolia",
-"name": "베르게니아",
+"id": "t8_all_giganteum",
+"name": "알리움 기간테움",
 "alias": [
-"Bergenia",
-"Bergenia cordifolia",
-"Elephant's Ears",
-"버게니아"
+"자이언트 알리움",
+"Allium giganteum",
+"Giant Onion",
+"알리움"
 ],
-"sci": "Bergenia cordifolia",
-"cat": "flower",
-"light": 2,
-"amount": 2,
-"days": 5,
-"winter": 10,
-"temp": "5~25℃",
-"min": -25,
-"pet": true,
-"care": "둥글고 두꺼운 잎 위로 이른 봄 분홍 꽃이 피어요. 추위에 강하고 겨울엔 잎이 붉게 물들어요. 겉흙이 마르면 주세요.",
-"habitat": "시베리아·몽골",
-"family": "Saxifragaceae",
-"familyKo": "범의귀과",
-"size": "s",
-"propagation": [
-"division"
-]
-},
-{
-"id": "t8_eus_grandiflorum",
-"name": "리시안셔스",
-"alias": [
-"꽃도라지",
-"Lisianthus",
-"Eustoma grandiflorum",
-"유스토마"
-],
-"sci": "Eustoma grandiflorum",
+"sci": "Allium giganteum",
 "cat": "flower",
 "light": 3,
-"amount": 2,
-"days": 4,
-"winter": 10,
-"temp": "15~25℃",
-"min": 5,
-"pet": true,
-"care": "장미처럼 겹겹이 피는 꽃이 오래가요. 과습에 약하니 겉흙이 마르면 주고, 잎에 물이 닿지 않게 하세요. 밝은 곳에 두세요.",
-"habitat": "미국 남부·멕시코",
-"family": "Gentianaceae",
-"familyKo": "용담과",
-"size": "s",
-"propagation": [
-"seed"
-]
-},
-{
-"id": "t8_als_aurea",
-"name": "알스트로메리아",
-"alias": [
-"Alstroemeria",
-"Alstroemeria aurea",
-"Peruvian Lily",
-"페루백합"
-],
-"sci": "Alstroemeria aurea",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 4,
-"winter": 10,
-"temp": "10~24℃",
-"min": -5,
+"amount": 1,
+"days": 6,
+"winter": 21,
+"temp": "10~25℃",
+"min": -20,
 "pet": false,
-"care": "줄무늬 무늬가 있는 꽃이 오래 피어요. 서늘한 곳을 좋아하고 뿌리가 과습하면 썩어요. 꽃대는 잘라내지 말고 아래에서 뽑아주면 새 꽃대가 나와요.",
-"habitat": "칠레·아르헨티나",
-"family": "Alstroemeriaceae",
-"familyKo": "알스트로메리아과",
+"care": "키 큰 꽃대 끝에 보라색 공 모양 꽃이 피어요. 배수가 좋은 흙에 가을에 심고, 과습하면 구근이 썩어요.",
+"habitat": "중앙아시아",
+"family": "Amaryllidaceae",
+"familyKo": "수선화과",
 "size": "m",
 "propagation": [
-"division"
+"bulb"
 ]
 },
 {
-"id": "t8_pul_officinalis",
-"name": "풀모나리아",
+"id": "t8_chi_forbesii",
+"name": "키오노독사",
 "alias": [
-"Pulmonaria",
-"Pulmonaria officinalis",
-"Lungwort",
-"렁워트"
+"Chionodoxa",
+"Chionodoxa forbesii",
+"Glory-of-the-snow",
+"설광화"
 ],
-"sci": "Pulmonaria officinalis",
+"sci": "Chionodoxa forbesii",
 "cat": "flower",
-"light": 1,
+"light": 3,
 "amount": 2,
-"days": 4,
-"winter": 10,
-"temp": "5~22℃",
+"days": 5,
+"winter": 21,
+"temp": "5~20℃",
 "min": -25,
-"pet": true,
-"care": "흰 점박이 잎 위로 분홍에서 파랑으로 변하는 꽃이 피어요. 그늘에서 잘 자라요. 흙이 마르지 않게 촉촉히 주세요.",
-"habitat": "유럽",
-"family": "Boraginaceae",
-"familyKo": "지치과",
+"pet": false,
+"care": "눈이 녹을 무렵 가운데가 흰 파란 별꽃이 위를 보고 피어요. 가을에 구근을 심고, 잎이 시들면 물을 끊으세요.",
+"habitat": "튀르키예 서부",
+"family": "Asparagaceae",
+"familyKo": "비짜루과",
 "size": "s",
 "propagation": [
-"division"
+"bulb"
 ]
 }
 ]
