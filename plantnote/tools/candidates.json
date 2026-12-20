@@ -1,5 +1,36 @@
 [
 {
+"id": "t8_amo_titanum",
+"name": "시체꽃 (타이탄 아룸)",
+"alias": [
+"시체꽃",
+"타이탄 아룸",
+"Titan Arum",
+"Corpse Flower",
+"Amorphophallus titanum",
+"아모르포팔루스 티타눔",
+"곤약속"
+],
+"sci": "Amorphophallus titanum",
+"cat": "flower",
+"light": 2,
+"amount": 2,
+"days": 4,
+"winter": 10,
+"temp": "24~32℃",
+"min": 18,
+"pet": false,
+"care": "세계에서 가장 큰 꽃차례를 피우는 식물로, 꽃이 필 때 썩은 고기 냄새로 파리를 불러요. 거대한 구근에서 해마다 잎 하나가 나무처럼 자라고, 몇 년 동안 구근을 키워야 꽃이 1~2일 피어요. 덥고 습한 곳에서 흙이 마르지 않게 주고, 잎이 시들면 휴면이니 물을 줄이세요. 집에서는 꽃까지 보기 어렵고 주로 식물원에서 키워요.",
+"habitat": "인도네시아 수마트라 열대우림",
+"family": "Araceae",
+"familyKo": "천남성과",
+"size": "l",
+"propagation": [
+"corm",
+"seed"
+]
+},
+{
 "id": "t8_pri_tamiana",
 "name": "프리물리나 타미아나",
 "alias": [
