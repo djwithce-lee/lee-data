@@ -1,139 +1,138 @@
 [
 {
-"id": "t8_ski_japonica",
-"name": "스키미아",
+"id": "t8_pri_tamiana",
+"name": "프리물리나 타미아나",
 "alias": [
-"Skimmia",
-"Skimmia japonica",
-"일본스키미아",
-"깃털나무"
+"Primulina tamiana",
+"키리타",
+"Chirita tamiana",
+"프리뮬리나"
 ],
-"sci": "Skimmia japonica",
+"sci": "Primulina tamiana",
 "cat": "flower",
-"light": 1,
-"amount": 2,
-"days": 5,
-"winter": 10,
-"temp": "5~22℃",
-"min": -15,
-"pet": false,
-"care": "겨울 내내 붉은 꽃봉오리가 달려 있다가 봄에 향기로운 흰 꽃이 피어요. 그늘을 좋아하고 강한 햇빛에 잎이 타요. 흙이 마르지 않게 주세요.",
-"habitat": "일본·중국",
-"family": "Rutaceae",
-"familyKo": "운향과",
-"size": "s",
-"propagation": [
-"cutting"
-]
-},
-{
-"id": "t8_gau_procumbens",
-"name": "가울테리아",
-"alias": [
-"체커베리",
-"Gaultheria procumbens",
-"Wintergreen",
-"윈터그린"
-],
-"sci": "Gaultheria procumbens",
-"cat": "fruit",
 "light": 2,
 "amount": 2,
-"days": 4,
+"days": 5,
 "winter": 7,
-"temp": "5~22℃",
-"min": -25,
-"pet": false,
-"care": "윤기 나는 잎 사이로 겨울에 빨간 열매가 달려요. 산성 흙을 좋아하고 마르면 잎이 상하니 촉촉하게 유지하세요. 반그늘이 좋아요.",
-"habitat": "북아메리카 동부",
-"family": "Ericaceae",
-"familyKo": "진달래과",
+"temp": "16~26℃",
+"min": 10,
+"pet": true,
+"care": "작은 로제트 잎 위로 보라 줄무늬가 있는 흰 꽃이 일 년 내내 피어요. 밝은 그늘에 두고, 겉흙이 마르면 잎에 닿지 않게 주세요.",
+"habitat": "중국 남부·베트남 석회암 지대",
+"family": "Gesneriaceae",
+"familyKo": "제스네리아과",
 "size": "s",
 "propagation": [
-"cutting",
+"leaf",
 "division"
 ]
 },
 {
-"id": "t8_pie_japonica",
-"name": "마취목",
+"id": "t8_pet_flaccida",
+"name": "페트로코스메아",
 "alias": [
-"피에리스",
-"Pieris japonica",
-"Japanese Andromeda",
-"아세비"
+"Petrocosmea flaccida",
+"Petrocosmea",
+"페트로코스메아 플라시다"
 ],
-"sci": "Pieris japonica",
+"sci": "Petrocosmea flaccida",
 "cat": "flower",
 "light": 2,
 "amount": 2,
 "days": 5,
-"winter": 10,
-"temp": "5~25℃",
-"min": -20,
-"pet": false,
-"care": "이른 봄 은방울 같은 흰 꽃이 늘어지고, 새순이 붉게 나와요. 산성 흙과 반그늘을 좋아해요. 겉흙이 마르면 주세요. 독성이 있어요.",
-"habitat": "일본·중국 동부",
-"family": "Ericaceae",
-"familyKo": "진달래과",
-"size": "m",
+"winter": 7,
+"temp": "15~25℃",
+"min": 8,
+"pet": true,
+"care": "솜털 덮인 납작한 로제트에서 연보라 작은 꽃이 피어요. 과습에 약하니 겉흙이 마르면 아래에서 물을 주세요. 밝은 그늘이 좋아요.",
+"habitat": "중국 쓰촨·윈난",
+"family": "Gesneriaceae",
+"familyKo": "제스네리아과",
+"size": "s",
 "propagation": [
-"cutting"
+"leaf",
+"division"
 ]
 },
 {
-"id": "t8_mah_japonica",
-"name": "뿔남천",
+"id": "t8_jus_carnea",
+"name": "유스티시아 카르네아",
 "alias": [
-"마호니아",
-"Mahonia japonica",
-"Mahonia",
-"Japanese Mahonia"
+"브라질리안 플룸",
+"Justicia carnea",
+"Brazilian Plume",
+"저스티시아"
 ],
-"sci": "Mahonia japonica",
+"sci": "Justicia carnea",
 "cat": "flower",
 "light": 2,
 "amount": 2,
-"days": 6,
-"winter": 10,
-"temp": "5~25℃",
-"min": -15,
+"days": 3,
+"winter": 7,
+"temp": "18~28℃",
+"min": 10,
 "pet": true,
-"care": "가시 있는 잎 끝에 겨울 노란 꽃이 이삭처럼 피고 향이 나요. 그늘에서도 잘 자라요. 겉흙이 마르면 주세요.",
-"habitat": "중국·대만",
-"family": "Berberidaceae",
-"familyKo": "매자나무과",
+"care": "분홍 깃털 같은 꽃송이가 가지 끝에 피어요. 물을 좋아해 겉흙이 마르면 흠뻑 주세요. 꽃이 지면 가지를 잘라주면 다시 피어요.",
+"habitat": "브라질 대서양림",
+"family": "Acanthaceae",
+"familyKo": "쥐꼬리망초과",
 "size": "m",
 "propagation": [
-"seed",
 "cutting"
 ]
 },
 {
-"id": "t8_cal_vulgaris",
-"name": "칼루나 (헤더)",
+"id": "t8_bar_cristata",
+"name": "바를레리아",
 "alias": [
-"헤더",
-"Calluna vulgaris",
-"Heather",
-"칼루나"
+"Barleria cristata",
+"Philippine Violet",
+"필리핀바이올렛"
 ],
-"sci": "Calluna vulgaris",
+"sci": "Barleria cristata",
 "cat": "flower",
 "light": 3,
 "amount": 2,
 "days": 3,
 "winter": 7,
-"temp": "5~22℃",
-"min": -20,
+"temp": "18~30℃",
+"min": 10,
 "pet": true,
-"care": "작은 종 꽃이 가지 가득 피어 가을·겨울을 장식해요. 산성 흙을 좋아하고 한 번 바싹 마르면 회복이 어려우니 촉촉하게 주세요. 서늘한 곳이 좋아요.",
-"habitat": "유럽·북아프리카",
-"family": "Ericaceae",
-"familyKo": "진달래과",
-"size": "s",
+"care": "나팔 모양 보라 꽃이 가을에 많이 피어요. 햇빛이 좋아야 꽃이 잘 피고, 겉흙이 마르면 주세요. 봄에 가지를 잘라 모양을 잡아주세요.",
+"habitat": "인도·동남아시아",
+"family": "Acanthaceae",
+"familyKo": "쥐꼬리망초과",
+"size": "m",
 "propagation": [
-"cutting"
+"cutting",
+"seed"
+]
+},
+{
+"id": "t8_dic_thyrsiflora",
+"name": "디코리산드라",
+"alias": [
+"Dichorisandra thyrsiflora",
+"Blue Ginger",
+"블루진저"
+],
+"sci": "Dichorisandra thyrsiflora",
+"cat": "flower",
+"light": 2,
+"amount": 2,
+"days": 3,
+"winter": 7,
+"temp": "18~28℃",
+"min": 10,
+"pet": true,
+"care": "대나무 같은 줄기 끝에 진한 파란 꽃송이가 피어요. 밝은 그늘에서 잘 자라고, 물을 좋아하니 흙이 마르지 않게 주세요.",
+"habitat": "브라질",
+"family": "Commelinaceae",
+"familyKo": "닭의장풀과",
+"size": "m",
+"propagation": [
+"cutting",
+"division"
 ]
 }
 ]
