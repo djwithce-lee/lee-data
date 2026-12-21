@@ -1,138 +1,135 @@
 [
 {
-"id": "t8_pri_tamiana",
-"name": "프리물리나 타미아나",
+"id": "t8_dyc_brevifolia",
+"name": "디키아",
 "alias": [
-"Primulina tamiana",
-"키리타",
-"Chirita tamiana",
-"프리뮬리나"
+"Dyckia",
+"Dyckia brevifolia",
+"디키아 브레비폴리아"
 ],
-"sci": "Primulina tamiana",
-"cat": "flower",
-"light": 2,
-"amount": 2,
-"days": 5,
-"winter": 7,
-"temp": "16~26℃",
-"min": 10,
-"pet": true,
-"care": "작은 로제트 잎 위로 보라 줄무늬가 있는 흰 꽃이 일 년 내내 피어요. 밝은 그늘에 두고, 겉흙이 마르면 잎에 닿지 않게 주세요.",
-"habitat": "중국 남부·베트남 석회암 지대",
-"family": "Gesneriaceae",
-"familyKo": "제스네리아과",
-"size": "s",
-"propagation": [
-"leaf",
-"division"
-]
-},
-{
-"id": "t8_pet_flaccida",
-"name": "페트로코스메아",
-"alias": [
-"Petrocosmea flaccida",
-"Petrocosmea",
-"페트로코스메아 플라시다"
-],
-"sci": "Petrocosmea flaccida",
-"cat": "flower",
-"light": 2,
-"amount": 2,
-"days": 5,
-"winter": 7,
-"temp": "15~25℃",
-"min": 8,
-"pet": true,
-"care": "솜털 덮인 납작한 로제트에서 연보라 작은 꽃이 피어요. 과습에 약하니 겉흙이 마르면 아래에서 물을 주세요. 밝은 그늘이 좋아요.",
-"habitat": "중국 쓰촨·윈난",
-"family": "Gesneriaceae",
-"familyKo": "제스네리아과",
-"size": "s",
-"propagation": [
-"leaf",
-"division"
-]
-},
-{
-"id": "t8_jus_carnea",
-"name": "유스티시아 카르네아",
-"alias": [
-"브라질리안 플룸",
-"Justicia carnea",
-"Brazilian Plume",
-"저스티시아"
-],
-"sci": "Justicia carnea",
-"cat": "flower",
-"light": 2,
-"amount": 2,
-"days": 3,
-"winter": 7,
-"temp": "18~28℃",
-"min": 10,
-"pet": true,
-"care": "분홍 깃털 같은 꽃송이가 가지 끝에 피어요. 물을 좋아해 겉흙이 마르면 흠뻑 주세요. 꽃이 지면 가지를 잘라주면 다시 피어요.",
-"habitat": "브라질 대서양림",
-"family": "Acanthaceae",
-"familyKo": "쥐꼬리망초과",
-"size": "m",
-"propagation": [
-"cutting"
-]
-},
-{
-"id": "t8_bar_cristata",
-"name": "바를레리아",
-"alias": [
-"Barleria cristata",
-"Philippine Violet",
-"필리핀바이올렛"
-],
-"sci": "Barleria cristata",
-"cat": "flower",
+"sci": "Dyckia brevifolia",
+"cat": "succulent",
 "light": 3,
-"amount": 2,
-"days": 3,
-"winter": 7,
-"temp": "18~30℃",
-"min": 10,
+"amount": 1,
+"days": 7,
+"winter": 21,
+"temp": "15~32℃",
+"min": 0,
 "pet": true,
-"care": "나팔 모양 보라 꽃이 가을에 많이 피어요. 햇빛이 좋아야 꽃이 잘 피고, 겉흙이 마르면 주세요. 봄에 가지를 잘라 모양을 잡아주세요.",
-"habitat": "인도·동남아시아",
-"family": "Acanthaceae",
-"familyKo": "쥐꼬리망초과",
-"size": "m",
+"care": "가시 돋친 단단한 잎이 로제트로 모이는 건조형 브로멜리아드예요. 햇빛을 많이 받아야 색이 진해져요. 흙이 다 마르면 흠뻑 주세요. 긴 꽃대에 주황 꽃이 피어요.",
+"habitat": "브라질 남부 바위 지대",
+"family": "Bromeliaceae",
+"familyKo": "파인애플과",
+"size": "s",
 "propagation": [
-"cutting",
+"pup",
 "seed"
 ]
 },
 {
-"id": "t8_dic_thyrsiflora",
-"name": "디코리산드라",
+"id": "t8_pui_berteroana",
+"name": "푸야 베르테로아나",
 "alias": [
-"Dichorisandra thyrsiflora",
-"Blue Ginger",
-"블루진저"
+"Puya berteroana",
+"Turquoise Puya",
+"청록 푸야"
 ],
-"sci": "Dichorisandra thyrsiflora",
+"sci": "Puya berteroana",
+"cat": "succulent",
+"light": 3,
+"amount": 1,
+"days": 10,
+"winter": 21,
+"temp": "10~30℃",
+"min": -5,
+"pet": true,
+"care": "은빛 가시 잎 로제트에서 청록색 꽃이 달린 커다란 꽃대가 올라와요. 건조에 강하니 흙이 충분히 마른 뒤 주세요. 햇빛이 많이 드는 곳이 좋아요.",
+"habitat": "칠레 중부 건조 산지",
+"family": "Bromeliaceae",
+"familyKo": "파인애플과",
+"size": "l",
+"propagation": [
+"seed",
+"pup"
+]
+},
+{
+"id": "t8_ort_gurkenii",
+"name": "오르토피툼 구르케니",
+"alias": [
+"Orthophytum gurkenii",
+"Orthophytum",
+"오르토피툼"
+],
+"sci": "Orthophytum gurkenii",
+"cat": "foliage",
+"light": 3,
+"amount": 2,
+"days": 6,
+"winter": 14,
+"temp": "16~30℃",
+"min": 8,
+"pet": true,
+"care": "구릿빛 잎에 은색 가로줄 무늬가 있는 땅에서 자라는 브로멜리아드예요. 밝을수록 색이 진해져요. 겉흙이 마르면 주세요.",
+"habitat": "브라질 미나스제라이스 바위 지대",
+"family": "Bromeliaceae",
+"familyKo": "파인애플과",
+"size": "s",
+"propagation": [
+"pup"
+]
+},
+{
+"id": "t8_pit_flammea",
+"name": "피트카이르니아",
+"alias": [
+"Pitcairnia flammea",
+"Pitcairnia",
+"피트케르니아"
+],
+"sci": "Pitcairnia flammea",
 "cat": "flower",
 "light": 2,
 "amount": 2,
-"days": 3,
-"winter": 7,
+"days": 4,
+"winter": 10,
 "temp": "18~28℃",
 "min": 10,
 "pet": true,
-"care": "대나무 같은 줄기 끝에 진한 파란 꽃송이가 피어요. 밝은 그늘에서 잘 자라고, 물을 좋아하니 흙이 마르지 않게 주세요.",
-"habitat": "브라질",
-"family": "Commelinaceae",
-"familyKo": "닭의장풀과",
-"size": "m",
+"care": "풀 같은 가는 잎 사이로 붉은 대롱 꽃이 이삭처럼 피어요. 반그늘에서 흙이 마르지 않게 주세요.",
+"habitat": "브라질 대서양림",
+"family": "Bromeliaceae",
+"familyKo": "파인애플과",
+"size": "s",
 "propagation": [
-"cutting",
-"division"
+"division",
+"seed"
+]
+},
+{
+"id": "t8_dyc_marnier",
+"name": "디키아 마르니에르라포스톨레이",
+"alias": [
+"Dyckia marnier-lapostollei",
+"디키아 마르니에"
+],
+"sci": "Dyckia marnier-lapostollei",
+"cat": "succulent",
+"light": 3,
+"amount": 1,
+"days": 8,
+"winter": 21,
+"temp": "15~32℃",
+"min": 0,
+"pet": true,
+"care": "은빛 비늘로 덮인 넓은 잎에 톱니 가시가 있는 디키아예요. 햇빛을 충분히 받게 하고, 흙이 다 마르면 흠뻑 주세요.",
+"habitat": "브라질 미나스제라이스",
+"family": "Bromeliaceae",
+"familyKo": "파인애플과",
+"size": "s",
+"propagation": [
+"pup",
+"seed"
 ]
 }
 ]
