@@ -1,163 +1,135 @@
 [
 {
-"id": "t8_hib_rosasinensis",
-"name": "하와이무궁화",
+"id": "t8_cro_crocosmiiflora",
+"name": "크로코스미아",
 "alias": [
-"히비스커스",
-"Hibiscus rosa-sinensis",
-"Chinese Hibiscus",
-"불상화"
+"몬트브레치아",
+"Crocosmia × crocosmiiflora",
+"Montbretia"
 ],
-"sci": "Hibiscus rosa sinensis",
+"sci": "Crocosmia × crocosmiiflora",
 "cat": "flower",
 "light": 3,
 "amount": 2,
-"days": 3,
-"winter": 7,
-"temp": "18~30℃",
-"min": 10,
+"days": 4,
+"winter": 14,
+"temp": "10~28℃",
+"min": -10,
 "pet": true,
-"care": "손바닥만 한 화려한 꽃이 하루씩 피고 져요. 햇빛을 많이 받아야 꽃이 잘 피고, 물을 좋아하니 겉흙이 마르면 흠뻑 주세요. 겨울엔 10℃ 이상 실내에 두세요.",
-"habitat": "아시아 열대 (원예 기원)",
-"family": "Malvaceae",
-"familyKo": "아욱과",
+"care": "여름에 주황색 꽃이 활처럼 휜 꽃대에 줄지어 피는 알뿌리 식물이에요. 햇빛이 잘 드는 곳에서 겉흙이 마르면 듬뿍 주고, 겨울엔 잎이 지면 물을 줄여요.",
+"habitat": "남아프리카 (원예 교잡종)",
+"family": "Iridaceae",
+"familyKo": "붓꽃과",
 "size": "m",
 "propagation": [
-"cutting"
+"division"
 ]
 },
 {
-"id": "t8_dud_pulverulenta",
-"name": "두들레야 풀베룰렌타",
+"id": "t8_gla_hybridus",
+"name": "글라디올러스",
 "alias": [
-"Dudleya pulverulenta",
-"Chalk Lettuce",
-"분칠 두들레야"
+"당창포",
+"Gladiolus × hortulanus",
+"Gladiolus",
+"Sword Lily"
 ],
-"sci": "Dudleya pulverulenta",
-"cat": "succulent",
+"sci": "Gladiolus × hortulanus",
+"cat": "flower",
 "light": 3,
-"amount": 1,
-"days": 14,
-"winter": 21,
-"temp": "8~28℃",
-"min": 0,
-"pet": true,
-"care": "하얀 가루를 뒤집어쓴 커다란 로제트가 아름다워요. 가루가 지워지지 않게 잎에 물이 닿지 않도록 흙에만 주세요. 여름엔 휴면하니 물을 거의 끊고, 서늘한 계절에 흙이 다 마르면 주세요.",
-"habitat": "미국 캘리포니아·멕시코 바하칼리포르니아",
-"family": "Crassulaceae",
-"familyKo": "돌나물과",
-"size": "s",
-"propagation": [
-"seed"
-]
-},
-{
-"id": "t8_sta_grandiflora",
-"name": "스타펠리아 그란디플로라",
-"alias": [
-"Stapelia grandiflora",
-"Carrion Flower",
-"불가사리꽃"
-],
-"sci": "Stapelia grandiflora",
-"cat": "succulent",
-"light": 3,
-"amount": 1,
-"days": 10,
-"winter": 21,
-"temp": "15~30℃",
-"min": 8,
-"pet": true,
-"care": "털이 보송한 커다란 불가사리 모양 꽃이 피고 냄새로 파리를 불러요. 햇빛이 좋은 곳에서 흙이 다 마르면 주고, 겨울엔 거의 말려 두세요.",
-"habitat": "남아프리카",
-"family": "Apocynaceae",
-"familyKo": "협죽도과",
-"size": "s",
-"propagation": [
-"cutting",
-"seed"
-]
-},
-{
-"id": "t8_alo_ciliaris",
-"name": "덩굴 알로에",
-"alias": [
-"Aloiampelos ciliaris",
-"Aloe ciliaris",
-"Climbing Aloe",
-"알로이암펠로스"
-],
-"sci": "Aloiampelos ciliaris",
-"cat": "succulent",
-"light": 3,
-"amount": 1,
-"days": 10,
-"winter": 21,
-"temp": "12~30℃",
-"min": 3,
+"amount": 2,
+"days": 4,
+"winter": 0,
+"temp": "15~28℃",
+"min": 5,
 "pet": false,
-"care": "가는 줄기가 덩굴처럼 뻗고 겨울~봄에 주황빛 붉은 꽃이 피는 알로에예요. 햇빛을 좋아하고 흙이 다 마르면 주세요.",
-"habitat": "남아프리카 이스턴케이프",
-"family": "Asphodelaceae",
-"familyKo": "아스포델루스과",
+"care": "칼 모양 잎 사이로 긴 꽃대가 올라와 아래부터 차례로 피어요. 봄에 알뿌리를 심고 겉흙이 마르면 주세요. 꽃대가 길어 지지대가 있으면 좋아요. 가을에 알뿌리를 캐서 보관해요.",
+"habitat": "원예 교잡종 (원종은 남아프리카)",
+"family": "Iridaceae",
+"familyKo": "붓꽃과",
 "size": "m",
 "propagation": [
-"cutting"
+"division"
 ]
 },
 {
-"id": "t8_ech_candicans",
-"name": "에키움 칸디칸스",
+"id": "t8_ner_bowdenii",
+"name": "네리네 보우데니",
 "alias": [
-"Echium candicans",
-"Pride of Madeira",
-"마데이라의 자랑"
+"Nerine bowdenii",
+"Guernsey Lily",
+"네리네"
 ],
-"sci": "Echium candicans",
+"sci": "Nerine bowdenii",
 "cat": "flower",
 "light": 3,
 "amount": 1,
-"days": 6,
-"winter": 14,
-"temp": "8~25℃",
-"min": -3,
+"days": 7,
+"winter": 21,
+"temp": "10~25℃",
+"min": -5,
 "pet": false,
-"care": "은빛 잎 위로 파란 꽃이 원뿔 모양으로 빽빽하게 피어요. 건조에 강하니 흙이 충분히 마른 뒤 주세요. 햇빛이 잘 드는 곳이 좋아요.",
-"habitat": "포르투갈 마데이라섬",
-"family": "Boraginaceae",
-"familyKo": "지치과",
-"size": "l",
+"care": "가을에 잎보다 먼저 분홍 꽃이 우산처럼 피어요. 알뿌리 윗부분이 흙 위로 나오게 얕게 심고, 잎이 자라는 동안 겉흙이 마르면 주세요. 여름 휴면 중엔 거의 말려 두세요.",
+"habitat": "남아프리카 드라켄즈버그",
+"family": "Amaryllidaceae",
+"familyKo": "수선화과",
+"size": "s",
 "propagation": [
-"seed",
-"cutting"
+"division"
 ]
 },
 {
-"id": "t8_leu_cordifolium",
-"name": "레우코스페르뭄",
+"id": "t8_die_pulcherrimum",
+"name": "디에라마",
 "alias": [
-"핀쿠션 프로테아",
-"Leucospermum cordifolium",
-"Pincushion Protea"
+"천사의 낚싯대",
+"Dierama pulcherrimum",
+"Angel's Fishing Rod"
 ],
-"sci": "Leucospermum cordifolium",
+"sci": "Dierama pulcherrimum",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 4,
+"winter": 10,
+"temp": "10~25℃",
+"min": -10,
+"pet": true,
+"care": "가늘고 긴 꽃대가 낚싯대처럼 휘어지며 분홍 종 모양 꽃이 매달려 피어요. 습한 흙을 좋아하니 자라는 동안 마르지 않게 주세요. 옮겨 심는 걸 싫어해요.",
+"habitat": "남아프리카",
+"family": "Iridaceae",
+"familyKo": "붓꽃과",
+"size": "m",
+"propagation": [
+"seed",
+"division"
+]
+},
+{
+"id": "t8_wat_borbonica",
+"name": "왓소니아 보르보니카",
+"alias": [
+"Watsonia borbonica",
+"Bugle Lily",
+"왓소니아"
+],
+"sci": "Watsonia borbonica",
 "cat": "flower",
 "light": 3,
 "amount": 2,
 "days": 5,
 "winter": 10,
 "temp": "10~25℃",
-"min": 0,
+"min": -3,
 "pet": true,
-"care": "바늘꽂이처럼 생긴 주황 꽃이 오래 피어요. 인산 비료를 싫어하니 비료는 거의 주지 마세요. 배수가 좋은 산성 흙에서 겉흙이 마르면 주세요.",
+"care": "봄~초여름에 분홍 나팔 모양 꽃이 긴 꽃대에 줄지어 피어요. 자라는 계절엔 겉흙이 마르면 주고, 여름 휴면기엔 물을 줄이세요.",
 "habitat": "남아프리카 웨스턴케이프",
-"family": "Proteaceae",
-"familyKo": "프로테아과",
+"family": "Iridaceae",
+"familyKo": "붓꽃과",
 "size": "m",
 "propagation": [
-"seed",
-"cutting"
+"division",
+"seed"
 ]
 }
 ]
