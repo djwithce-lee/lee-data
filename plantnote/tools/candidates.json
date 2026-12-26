@@ -1,132 +1,135 @@
 [
 {
-"id": "t8_cro_crocosmiiflora",
-"name": "크로코스미아",
+"id": "t8_tul_violacea",
+"name": "툴바기아 비올라케아",
 "alias": [
-"몬트브레치아",
-"Crocosmia × crocosmiiflora",
-"Montbretia"
+"소사이어티 갈릭",
+"Tulbaghia violacea",
+"Society Garlic",
+"툴바기아"
 ],
-"sci": "Crocosmia × crocosmiiflora",
+"sci": "Tulbaghia violacea",
 "cat": "flower",
 "light": 3,
 "amount": 2,
-"days": 4,
+"days": 5,
 "winter": 14,
-"temp": "10~28℃",
-"min": -10,
-"pet": true,
-"care": "여름에 주황색 꽃이 활처럼 휜 꽃대에 줄지어 피는 알뿌리 식물이에요. 햇빛이 잘 드는 곳에서 겉흙이 마르면 듬뿍 주고, 겨울엔 잎이 지면 물을 줄여요.",
-"habitat": "남아프리카 (원예 교잡종)",
-"family": "Iridaceae",
-"familyKo": "붓꽃과",
-"size": "m",
+"temp": "10~30℃",
+"min": -5,
+"pet": false,
+"care": "가는 잎 위로 연보라 별 모양 꽃이 오래 피고, 잎을 만지면 마늘 향이 나요. 햇빛을 좋아하고 겉흙이 마르면 주세요. 건조에도 잘 견뎌요.",
+"habitat": "남아프리카",
+"family": "Amaryllidaceae",
+"familyKo": "수선화과",
+"size": "s",
 "propagation": [
-"division"
+"division",
+"seed"
 ]
 },
 {
-"id": "t8_gla_hybridus",
-"name": "글라디올러스",
+"id": "t8_spa_tricolor",
+"name": "스파락시스",
 "alias": [
-"당창포",
-"Gladiolus × hortulanus",
-"Gladiolus",
-"Sword Lily"
+"할리퀸 플라워",
+"Sparaxis tricolor",
+"Harlequin Flower"
 ],
-"sci": "Gladiolus × hortulanus",
+"sci": "Sparaxis tricolor",
 "cat": "flower",
 "light": 3,
 "amount": 2,
 "days": 4,
 "winter": 0,
-"temp": "15~28℃",
-"min": 5,
-"pet": false,
-"care": "칼 모양 잎 사이로 긴 꽃대가 올라와 아래부터 차례로 피어요. 봄에 알뿌리를 심고 겉흙이 마르면 주세요. 꽃대가 길어 지지대가 있으면 좋아요. 가을에 알뿌리를 캐서 보관해요.",
-"habitat": "원예 교잡종 (원종은 남아프리카)",
+"temp": "8~25℃",
+"min": -2,
+"pet": true,
+"care": "봄에 주황·빨강 꽃잎 가운데 노랑과 검정 무늬가 선명한 꽃이 피어요. 가을에 알뿌리를 심고 자라는 동안 겉흙이 마르면 주세요. 꽃이 지고 잎이 마르면 물을 끊어요.",
+"habitat": "남아프리카 웨스턴케이프",
 "family": "Iridaceae",
 "familyKo": "붓꽃과",
-"size": "m",
-"propagation": [
-"division"
-]
-},
-{
-"id": "t8_ner_bowdenii",
-"name": "네리네 보우데니",
-"alias": [
-"Nerine bowdenii",
-"Guernsey Lily",
-"네리네"
-],
-"sci": "Nerine bowdenii",
-"cat": "flower",
-"light": 3,
-"amount": 1,
-"days": 7,
-"winter": 21,
-"temp": "10~25℃",
-"min": -5,
-"pet": false,
-"care": "가을에 잎보다 먼저 분홍 꽃이 우산처럼 피어요. 알뿌리 윗부분이 흙 위로 나오게 얕게 심고, 잎이 자라는 동안 겉흙이 마르면 주세요. 여름 휴면 중엔 거의 말려 두세요.",
-"habitat": "남아프리카 드라켄즈버그",
-"family": "Amaryllidaceae",
-"familyKo": "수선화과",
 "size": "s",
 "propagation": [
-"division"
+"division",
+"seed"
 ]
 },
 {
-"id": "t8_die_pulcherrimum",
-"name": "디에라마",
+"id": "t8_eu_comosa",
+"name": "유코미스 코모사",
 "alias": [
-"천사의 낚싯대",
-"Dierama pulcherrimum",
-"Angel's Fishing Rod"
+"파인애플 릴리",
+"Eucomis comosa",
+"Pineapple Lily"
 ],
-"sci": "Dierama pulcherrimum",
+"sci": "Eucomis comosa",
 "cat": "flower",
 "light": 3,
 "amount": 2,
 "days": 4,
-"winter": 10,
-"temp": "10~25℃",
-"min": -10,
+"winter": 0,
+"temp": "15~30℃",
+"min": -5,
 "pet": true,
-"care": "가늘고 긴 꽃대가 낚싯대처럼 휘어지며 분홍 종 모양 꽃이 매달려 피어요. 습한 흙을 좋아하니 자라는 동안 마르지 않게 주세요. 옮겨 심는 걸 싫어해요.",
+"care": "꽃대 끝에 잎 다발이 달려 파인애플처럼 보이는 여름 알뿌리 꽃이에요. 자라는 동안 겉흙이 마르면 듬뿍 주고, 잎이 지는 겨울엔 말려 두세요.",
 "habitat": "남아프리카",
-"family": "Iridaceae",
-"familyKo": "붓꽃과",
+"family": "Asparagaceae",
+"familyKo": "비짜루과",
 "size": "m",
 "propagation": [
-"seed",
-"division"
+"division",
+"seed"
 ]
 },
 {
-"id": "t8_wat_borbonica",
-"name": "왓소니아 보르보니카",
+"id": "t8_ixi_viridiflora",
+"name": "익시아 비리디플로라",
 "alias": [
-"Watsonia borbonica",
-"Bugle Lily",
-"왓소니아"
+"Ixia viridiflora",
+"Green Ixia",
+"청록 익시아"
 ],
-"sci": "Watsonia borbonica",
+"sci": "Ixia viridiflora",
 "cat": "flower",
 "light": 3,
 "amount": 2,
-"days": 5,
-"winter": 10,
-"temp": "10~25℃",
-"min": -3,
+"days": 4,
+"winter": 0,
+"temp": "8~25℃",
+"min": 0,
 "pet": true,
-"care": "봄~초여름에 분홍 나팔 모양 꽃이 긴 꽃대에 줄지어 피어요. 자라는 계절엔 겉흙이 마르면 주고, 여름 휴면기엔 물을 줄이세요.",
+"care": "청록색 꽃잎 가운데가 검보라색인 드문 색의 꽃이 가는 꽃대에 줄지어 피어요. 가을에 심고 자라는 동안 겉흙이 마르면 주세요. 여름 휴면기엔 물을 끊어요.",
 "habitat": "남아프리카 웨스턴케이프",
 "family": "Iridaceae",
 "familyKo": "붓꽃과",
-"size": "m",
+"size": "s",
+"propagation": [
+"division",
+"seed"
+]
+},
+{
+"id": "t8_bab_rubrocyanea",
+"name": "바비아나 루브로키아네아",
+"alias": [
+"Babiana rubrocyanea",
+"Wine Cups",
+"바비아나"
+],
+"sci": "Babiana rubrocyanea",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 4,
+"winter": 0,
+"temp": "8~25℃",
+"min": 0,
+"pet": true,
+"care": "파란 꽃잎 가운데가 진한 빨강인 꽃이 봄에 피어요. 털이 보송한 주름 잎이 특징이에요. 가을에 심고 자라는 동안 겉흙이 마르면 주세요.",
+"habitat": "남아프리카 웨스턴케이프",
+"family": "Iridaceae",
+"familyKo": "붓꽃과",
+"size": "s",
 "propagation": [
 "division",
 "seed"
