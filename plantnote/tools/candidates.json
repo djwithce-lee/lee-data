@@ -1,140 +1,135 @@
 [
 {
-"id": "t8_sar_confusa",
-"name": "사르코코카",
+"id": "t8_era_hyemalis",
+"name": "겨울바람꽃 (에란티스 히에말리스)",
 "alias": [
-"스위트 박스",
-"Sarcococca confusa",
-"Sweet Box"
+"Eranthis hyemalis",
+"Winter Aconite",
+"에란티스"
 ],
-"sci": "Sarcococca confusa",
-"cat": "foliage",
-"tree": true,
-"light": 1,
+"sci": "Eranthis hyemalis",
+"cat": "flower",
+"light": 2,
 "amount": 2,
 "days": 5,
 "winter": 10,
-"temp": "0~25℃",
-"min": -15,
-"pet": true,
-"care": "그늘에서도 잘 자라는 상록 관목으로, 한겨울에 작은 흰 꽃이 피어 달콤한 향이 멀리까지 퍼져요. 꽃 뒤에 검은 열매가 달려요. 겉흙이 마르면 주세요.",
-"habitat": "중국 (원예종)",
-"family": "Buxaceae",
-"familyKo": "회양목과",
-"size": "m",
+"temp": "-5~20℃",
+"min": -25,
+"pet": false,
+"care": "늦겨울 눈 사이로 잎 깃 위에 노란 컵 모양 꽃이 피는 작은 알뿌리 식물이에요. 낙엽수 아래 반그늘을 좋아하고, 봄에 잎이 지면 휴면해요. 흙이 너무 마르지 않게 해 주세요.",
+"habitat": "유럽 남부",
+"family": "Ranunculaceae",
+"familyKo": "미나리아재비과",
+"size": "s",
 "propagation": [
-"cutting",
+"division",
 "seed"
 ]
 },
 {
-"id": "t8_vib_tinus",
-"name": "비부르눔 티누스",
+"id": "t8_pus_scilloides",
+"name": "푸슈키니아",
 "alias": [
-"Viburnum tinus",
-"Laurustinus",
-"지중해 가막살"
+"Puschkinia scilloides",
+"Striped Squill",
+"줄무늬 실라"
 ],
-"sci": "Viburnum tinus",
+"sci": "Puschkinia scilloides",
 "cat": "flower",
-"tree": true,
 "light": 3,
+"amount": 2,
+"days": 5,
+"winter": 0,
+"temp": "0~20℃",
+"min": -25,
+"pet": true,
+"care": "이른 봄 연하늘색 꽃잎 가운데 진한 파란 줄무늬가 있는 작은 꽃이 피어요. 가을에 심고, 잎이 자라는 봄에 겉흙이 마르면 주세요. 여름엔 휴면해요.",
+"habitat": "코카서스·터키·이란",
+"family": "Asparagaceae",
+"familyKo": "비짜루과",
+"size": "s",
+"propagation": [
+"division",
+"seed"
+]
+},
+{
+"id": "t8_ane_blanda",
+"name": "아네모네 블란다",
+"alias": [
+"Anemone blanda",
+"Grecian Windflower",
+"그리스 바람꽃"
+],
+"sci": "Anemone blanda",
+"cat": "flower",
+"light": 3,
+"amount": 2,
+"days": 5,
+"winter": 0,
+"temp": "0~22℃",
+"min": -20,
+"pet": false,
+"care": "이른 봄 데이지처럼 생긴 파랑·분홍·흰 꽃이 낮게 깔려 피어요. 가을에 덩이줄기를 하루 불려 심으면 싹이 잘 나요. 봄에 겉흙이 마르면 주세요.",
+"habitat": "그리스·터키",
+"family": "Ranunculaceae",
+"familyKo": "미나리아재비과",
+"size": "s",
+"propagation": [
+"division"
+]
+},
+{
+"id": "t8_pul_vulgaris",
+"name": "서양할미꽃",
+"alias": [
+"Pulsatilla vulgaris",
+"Pasque Flower",
+"풀사틸라"
+],
+"sci": "Pulsatilla vulgaris",
+"cat": "flower",
+"light": 3,
+"amount": 1,
+"days": 6,
+"winter": 14,
+"temp": "0~25℃",
+"min": -25,
+"pet": false,
+"care": "봄에 솜털 덮인 보라 종 모양 꽃이 피고, 꽃이 진 뒤 깃털 같은 씨앗 뭉치가 생겨요. 배수가 아주 좋은 흙에서 건조하게 키우세요. 옮겨 심는 걸 싫어해요.",
+"habitat": "유럽",
+"family": "Ranunculaceae",
+"familyKo": "미나리아재비과",
+"size": "s",
+"propagation": [
+"seed"
+]
+},
+{
+"id": "t8_hep_nobilis",
+"name": "서양노루귀",
+"alias": [
+"Hepatica nobilis",
+"Liverleaf",
+"헤파티카"
+],
+"sci": "Hepatica nobilis",
+"cat": "flower",
+"light": 2,
 "amount": 2,
 "days": 5,
 "winter": 10,
-"temp": "0~28℃",
-"min": -10,
-"pet": true,
-"care": "겨울~봄에 분홍 꽃봉오리가 흰 꽃으로 피고, 뒤에 금속빛 파란 열매가 달리는 상록 관목이에요. 햇빛이나 반그늘에서 겉흙이 마르면 주세요.",
-"habitat": "지중해 연안",
-"family": "Viburnaceae",
-"familyKo": "산분꽃나무과",
-"size": "l",
-"propagation": [
-"cutting"
-]
-},
-{
-"id": "t8_eri_carnea",
-"name": "에리카 카르네아",
-"alias": [
-"겨울 히스",
-"Erica carnea",
-"Winter Heath"
-],
-"sci": "Erica carnea",
-"cat": "flower",
-"tree": true,
-"light": 3,
-"amount": 2,
-"days": 4,
-"winter": 7,
-"temp": "0~25℃",
-"min": -20,
-"pet": true,
-"care": "바늘 같은 잎 사이로 한겨울부터 분홍 종 모양 꽃이 빽빽하게 피는 낮은 관목이에요. 다른 히스와 달리 석회질 흙도 견뎌요. 흙이 마르지 않게 주세요.",
-"habitat": "유럽 알프스",
-"family": "Ericaceae",
-"familyKo": "진달래과",
+"temp": "0~22℃",
+"min": -25,
+"pet": false,
+"care": "이른 봄 세 갈래 잎 사이로 파랑·분홍·흰 작은 꽃이 피어요. 낙엽수 아래 같은 반그늘과 부엽토가 많은 흙을 좋아해요. 흙이 마르지 않게 주세요.",
+"habitat": "유럽·북아시아",
+"family": "Ranunculaceae",
+"familyKo": "미나리아재비과",
 "size": "s",
 "propagation": [
-"cutting"
-]
-},
-{
-"id": "t8_cor_mas",
-"name": "코르누스 마스",
-"alias": [
-"서양 산수유",
-"Cornus mas",
-"Cornelian Cherry"
-],
-"sci": "Cornus mas",
-"cat": "flower",
-"tree": true,
-"light": 3,
-"amount": 2,
-"days": 5,
-"winter": 14,
-"temp": "-5~30℃",
-"min": -25,
-"pet": true,
-"care": "이른 봄 잎보다 먼저 작은 노란 꽃이 가지 가득 피고, 여름엔 빨간 열매가 달려 먹을 수 있어요. 튼튼해서 햇빛이 드는 곳에서 겉흙이 마르면 주면 잘 자라요.",
-"habitat": "유럽 남부·서아시아",
-"family": "Cornaceae",
-"familyKo": "층층나무과",
-"size": "l",
-"propagation": [
-"seed",
-"cutting"
-]
-},
-{
-"id": "t8_cor_avellana",
-"name": "헤이즐넛 (서양개암나무)",
-"alias": [
-"Corylus avellana",
-"Common Hazel",
-"헤이즐넛",
-"개암"
-],
-"sci": "Corylus avellana",
-"cat": "foliage",
-"tree": true,
-"light": 3,
-"amount": 2,
-"days": 5,
-"winter": 14,
-"temp": "-5~28℃",
-"min": -25,
-"pet": true,
-"care": "늦겨울 잎이 나기 전에 노란 꼬리 모양 수꽃이 늘어지고, 가을엔 고소한 헤이즐넛이 열려요. 햇빛이 드는 곳에서 겉흙이 마르면 주세요. 가지가 꼬여 자라는 '콘토르타' 품종도 인기예요.",
-"habitat": "유럽·서아시아 (원종)",
-"family": "Betulaceae",
-"familyKo": "자작나무과",
-"size": "l",
-"propagation": [
-"cutting"
+"division",
+"seed"
 ]
 }
 ]
