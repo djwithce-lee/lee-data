@@ -1,133 +1,140 @@
 [
 {
-"id": "t8_nar_tazetta",
-"name": "금잔옥대 (제주수선화)",
+"id": "t8_auc_japonica",
+"name": "식나무",
 "alias": [
-"Narcissus tazetta",
-"Paperwhite",
-"타제타 수선화",
-"제주수선"
+"Aucuba japonica",
+"Japanese Laurel",
+"아오키"
 ],
-"sci": "Narcissus tazetta",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 5,
-"winter": 7,
-"temp": "5~20℃",
-"min": -5,
-"pet": false,
-"care": "한겨울~이른 봄 흰 꽃잎 가운데 노란 컵이 있는 작은 꽃이 여러 송이 모여 피고 향이 진해요. 제주에서 겨울에 피는 그 수선화예요. 서늘하고 밝은 곳에서 겉흙이 마르면 주세요.",
-"habitat": "지중해~동아시아",
-"family": "Amaryllidaceae",
-"familyKo": "수선화과",
-"size": "s",
-"propagation": [
-"division"
-]
-},
-{
-"id": "t8_iri_histrioides",
-"name": "아이리스 히스트리오이데스",
-"alias": [
-"Iris histrioides",
-"Harput Iris"
-],
-"sci": "Iris histrioides",
-"cat": "flower",
-"light": 3,
+"sci": "Aucuba japonica",
+"cat": "foliage",
+"tree": true,
+"light": 1,
 "amount": 2,
 "days": 5,
 "winter": 10,
-"temp": "-5~20℃",
-"min": -20,
+"temp": "0~28℃",
+"min": -10,
 "pet": false,
-"care": "눈이 녹기 전부터 땅에 붙은 듯 짙은 파란 꽃이 피는 작은 알뿌리 붓꽃이에요. 가을에 심고 배수가 좋은 흙에서 겉흙이 마르면 주세요. 여름엔 휴면해요.",
-"habitat": "터키",
-"family": "Iridaceae",
-"familyKo": "붓꽃과",
-"size": "s",
+"care": "그늘에서도 잘 자라는 윤기 나는 상록 관목으로, 겨울에 빨간 열매가 달려요. 남부 해안 숲에 자생해요. 겉흙이 마르면 주고, 강한 햇빛은 잎이 탈 수 있어요.",
+"habitat": "한국 남부·일본·중국",
+"family": "Garryaceae",
+"familyKo": "가리아과",
+"size": "m",
 "propagation": [
-"division"
-]
-},
-{
-"id": "t8_chi_luciliae",
-"name": "키오노독사 루킬리아이",
-"alias": [
-"Chionodoxa luciliae",
-"Glory-of-the-snow",
-"눈의 영광"
-],
-"sci": "Chionodoxa luciliae",
-"cat": "flower",
-"light": 3,
-"amount": 2,
-"days": 5,
-"winter": 0,
-"temp": "0~20℃",
-"min": -25,
-"pet": true,
-"care": "눈이 녹을 무렵 가운데가 흰 파란 별 모양 꽃이 피어요. 가을에 심고 봄에 겉흙이 마르면 주세요. 잘 퍼져서 해마다 늘어나요.",
-"habitat": "터키 서부",
-"family": "Asparagaceae",
-"familyKo": "비짜루과",
-"size": "s",
-"propagation": [
-"division",
+"cutting",
 "seed"
 ]
 },
 {
-"id": "t8_gal_elwesii",
-"name": "갈란투스 엘웨시",
+"id": "t8_sar_glabra",
+"name": "죽절초",
 "alias": [
-"Galanthus elwesii",
-"Giant Snowdrop",
-"큰 스노드롭"
+"Sarcandra glabra",
+"Glabrous Sarcandra",
+"초산호"
 ],
-"sci": "Galanthus elwesii",
-"cat": "flower",
-"light": 2,
+"sci": "Sarcandra glabra",
+"cat": "foliage",
+"tree": true,
+"light": 1,
 "amount": 2,
-"days": 5,
-"winter": 10,
-"temp": "-5~18℃",
-"min": -25,
-"pet": false,
-"care": "일반 스노드롭보다 크고 넓은 잎 사이로 늦겨울 흰 종 모양 꽃이 고개 숙여 피어요. 안쪽 꽃잎에 초록 무늬가 두 개 있어요. 반그늘에서 흙이 너무 마르지 않게 해 주세요.",
-"habitat": "터키·발칸반도",
-"family": "Amaryllidaceae",
-"familyKo": "수선화과",
+"days": 4,
+"winter": 7,
+"temp": "5~28℃",
+"min": 0,
+"pet": true,
+"care": "대나무처럼 마디가 있는 줄기 끝에 겨울 동안 빨간 열매가 송이로 달려요. 제주에 자생하는 귀한 식물이에요. 반그늘에서 흙이 마르지 않게 주세요.",
+"habitat": "한국 제주·일본·중국",
+"family": "Chloranthaceae",
+"familyKo": "홀아비꽃대과",
 "size": "s",
 "propagation": [
-"division"
+"cutting",
+"seed"
 ]
 },
 {
-"id": "t8_hel_niger",
-"name": "크리스마스 로즈 (헬레보루스 니게르)",
+"id": "t8_sta_praecox",
+"name": "통조화",
 "alias": [
-"Helleborus niger",
-"Christmas Rose",
-"니게르"
+"Stachyurus praecox",
+"Early Stachyurus",
+"키부시"
 ],
-"sci": "Helleborus niger",
+"sci": "Stachyurus praecox",
 "cat": "flower",
+"tree": true,
 "light": 2,
 "amount": 2,
 "days": 5,
-"winter": 7,
-"temp": "-5~22℃",
-"min": -25,
+"winter": 14,
+"temp": "0~28℃",
+"min": -15,
+"pet": true,
+"care": "이른 봄 잎보다 먼저 연노랑 종 모양 꽃이 줄줄이 늘어져 피어요. 반그늘에서 겉흙이 마르면 주세요. 꽃이 진 뒤 가지를 정리해요.",
+"habitat": "일본",
+"family": "Stachyuraceae",
+"familyKo": "통조화과",
+"size": "l",
+"propagation": [
+"cutting",
+"seed"
+]
+},
+{
+"id": "t8_cor_spicata",
+"name": "일본히어리",
+"alias": [
+"Corylopsis spicata",
+"Spike Winter Hazel",
+"토사미즈키"
+],
+"sci": "Corylopsis spicata",
+"cat": "flower",
+"tree": true,
+"light": 2,
+"amount": 2,
+"days": 5,
+"winter": 14,
+"temp": "0~28℃",
+"min": -15,
+"pet": true,
+"care": "이른 봄 잎이 나기 전에 연노랑 꽃이 이삭처럼 늘어져 은은한 향을 내요. 우리 히어리의 친척이에요. 반그늘과 약산성 흙에서 흙이 마르지 않게 주세요.",
+"habitat": "일본 시코쿠",
+"family": "Hamamelidaceae",
+"familyKo": "조록나무과",
+"size": "l",
+"propagation": [
+"cutting",
+"seed"
+]
+},
+{
+"id": "t8_ski_reevesiana",
+"name": "스키미아 리베시아나",
+"alias": [
+"Skimmia reevesiana",
+"Reeves Skimmia"
+],
+"sci": "Skimmia reevesiana",
+"cat": "foliage",
+"tree": true,
+"light": 1,
+"amount": 2,
+"days": 5,
+"winter": 10,
+"temp": "0~25℃",
+"min": -10,
 "pet": false,
-"care": "한겨울에 크고 하얀 꽃이 피는 진짜 크리스마스 로즈예요. 반그늘과 서늘한 곳을 좋아하고, 흙이 마르지 않게 주세요. 모든 부분에 독이 있어요.",
-"habitat": "유럽 알프스",
-"family": "Ranunculaceae",
-"familyKo": "미나리아재비과",
+"care": "한 그루에서 열매가 맺히는 스키미아로, 봄에 흰 꽃이 피고 겨울 내내 빨간 열매가 달려요. 그늘을 좋아하고 약산성 흙에서 흙이 마르지 않게 주세요.",
+"habitat": "중국·대만·필리핀",
+"family": "Rutaceae",
+"familyKo": "운향과",
 "size": "s",
 "propagation": [
-"division",
+"cutting",
 "seed"
 ]
 }
